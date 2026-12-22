@@ -229,6 +229,30 @@
       "authorStatus": "unverified",
       "category": "files",
       "downloadUrl": "https://github.com/Dimmoks/mtool-registry/releases/download/pkg-com.testauthor.beta-demo-1.0.0/com.testauthor.beta-demo-1.0.0.mtpkg",
+      "downloads": 2,
+      "firstPublishedAt": "2026-12-22",
+      "glyph": "hash",
+      "id": "com.testauthor.beta-demo",
+      "minAppVersion": "0.1.0",
+      "name": "Beta Author Demo",
+      "permissions": [
+        "fs:read:picked"
+      ],
+      "publishedAt": "2026-12-22",
+      "publishedCount": 2,
+      "sha256": "db7263daf8fd72f5bc2fe63a444d0f58805c614ffb2a35428afa83949aabfe6b",
+      "size": 1333,
+      "summary": "Модуль MTool: файли",
+      "tier": "A",
+      "url": "packages/com.testauthor.beta-demo-1.0.0.mtpkg",
+      "version": "1.0.0"
+    },
+    {
+      "author": "author",
+      "authorKey": "393a2094cb58f2c50944cead9f1cfd7d4997af3072244dc8a0cbc0f5eaa4b4bb",
+      "authorStatus": "unverified",
+      "category": "files",
+      "downloadUrl": "https://github.com/Dimmoks/mtool-registry/releases/download/pkg-com.testauthor.beta-demo-1.0.1/com.testauthor.beta-demo-1.0.1.mtpkg",
       "downloads": 0,
       "firstPublishedAt": "2026-12-22",
       "glyph": "hash",
@@ -239,13 +263,13 @@
         "fs:read:picked"
       ],
       "publishedAt": "2026-12-22",
-      "publishedCount": 1,
-      "sha256": "db7263daf8fd72f5bc2fe63a444d0f58805c614ffb2a35428afa83949aabfe6b",
-      "size": 1333,
+      "publishedCount": 2,
+      "sha256": "3803e23e68fb342b4c567e9cdb59beeb611eaba42d3e3ab3d12a026b462fb054",
+      "size": 1335,
       "summary": "Модуль MTool: файли",
       "tier": "A",
-      "url": "packages/com.testauthor.beta-demo-1.0.0.mtpkg",
-      "version": "1.0.0"
+      "url": "packages/com.testauthor.beta-demo-1.0.1.mtpkg",
+      "version": "1.0.1"
     }
   ],
   "revoked": [],
