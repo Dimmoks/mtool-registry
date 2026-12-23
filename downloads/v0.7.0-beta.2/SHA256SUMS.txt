@@ -1,0 +1,2 @@
+d11ad490cf4ec08291b4f682468df8a8bb76c70122e7b1afd2deb697e068b3d8  MTool_0.7.0-beta.2_x64-setup.exe
+a5c7a09583b2b75bf1f9a9a5e5397a5242d4c81ecda8faa9ce8995048806b59c  mtool.exe
